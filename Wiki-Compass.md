@@ -23,3 +23,16 @@ Clique [aqui](https://github.com/fernandokerico/Sprint1) para acessar o reposit�
 * Introdução ao Postman;
 
 Clique [aqui](https://github.com/fernandokerico/Sprint2/blob/pb_sprint2/README.md) para acessar o repositório da Sprint 2.
+
+---
+
+
+#### Sprint 3:
+* Planejamento e análise;
+* DoD, DoR e Acceptance Criteria;
+* Gestão de Issues;
+* Gestão de Testes;
+* Execução de Testes
+
+Clique [aqui](https://github.com/fernandokerico/ProjetoGit/tree/pb_Sprint3/Sprint3) para acessar o repositório da Sprint 3.
+
