@@ -36,3 +36,14 @@ Clique [aqui](https://github.com/fernandokerico/Sprint2/blob/pb_sprint2/README.m
 
 Clique [aqui](https://github.com/fernandokerico/ProjetoGit/tree/pb_Sprint3/Sprint3) para acessar o repositório da Sprint 3.
 
+---
+
+#### Sprint 4:
+* Teste exploratórios;
+* JavaScript;
+* TDD;
+* Mocha e Chai
+
+Clique [aqui](https://github.com/fernandokerico/ProjetoGit/tree/pb_sprint4/Sprint4
+) para acessar o repositório da Sprint 4.
+
